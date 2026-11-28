@@ -1,0 +1,7 @@
+pmOnFail: ignore
+
+minimumReleaseAgeExclude:
+  - '@next/*'
+  - next
+  - '@eslint/config-array@0.23.7'
+  - eslint@10.16.0

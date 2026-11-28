@@ -1,0 +1,15 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="180" rx="37" fill="#4F46E5"/>
+  <!-- document body -->
+  <rect x="45" y="30" width="75" height="95" rx="6" fill="white"/>
+  <!-- folded corner -->
+  <path d="M105 30 L120 45 L105 45 Z" fill="#4F46E5" opacity="0.4"/>
+  <path d="M105 30 L120 45 L105 45 Z" fill="#C7D2FE"/>
+  <!-- PDF text lines -->
+  <rect x="57" y="72" width="51" height="6" rx="3" fill="#4F46E5" opacity="0.7"/>
+  <rect x="57" y="86" width="40" height="6" rx="3" fill="#4F46E5" opacity="0.5"/>
+  <rect x="57" y="100" width="46" height="6" rx="3" fill="#4F46E5" opacity="0.5"/>
+  <!-- PDF label -->
+  <rect x="38" y="105" width="52" height="22" rx="5" fill="#4F46E5"/>
+  <text x="64" y="121" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="white" text-anchor="middle">PDF</text>
+</svg>
